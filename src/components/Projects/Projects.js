@@ -137,7 +137,7 @@ function Projects() {
               imgPath={rotcph}
               isWeb={true}
               title="ROTC Philippines"
-              description="I served as the Social Media Manager, Graphic Designer, and Content Strategist for the official Facebook page of ROTC Philippines, where I led the end-to-end content and community management for a national audience. I developed and executed a content strategy focused on increasing public awareness and engagement around ROTC events, cadet achievements, and national updates. My responsibilities included designing branded graphics, editing photos and videos, writing copy for posts, and managing the publishing calendar."
+              description="I served as the Social Media Manager, Graphic Designer, and Content Strategist for the official Facebook page of ROTC Philippines Daily, where I led the end-to-end content and community management for a national audience. I developed and executed a content strategy focused on increasing public awareness and engagement around ROTC events, cadet achievements, and national updates. My responsibilities included designing branded graphics, editing photos and videos, writing copy for posts, and managing the publishing calendar."
               webLink="https://www.facebook.com/rotcdaily"            
             />
           </Col>
