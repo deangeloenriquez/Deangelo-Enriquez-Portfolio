@@ -50,22 +50,22 @@ function Projects() {
 
           <Col md={4} className="project-card">
             <ProjectCard
+              imgPath={tolentino}
+              isWeb={true}
+              title="Sen. Francis Tolentino’s Official Website"
+              description="I developed and maintained the official website of Senator Francis Tolentino, serving as a digital hub for legislative updates, public service announcements, media content, and community engagement. Built on WordPress, the site was designed to reflect the senator’s values, amplify his advocacies, and provide constituents with easy access to resources and news."
+              webLink="https://francistolentino.ph/"            
+            />
+          </Col>
+
+          <Col md={4} className="project-card">
+            <ProjectCard
               imgPath={rsdorm}
               isDoc={false}
               isWeb={false}
               title="RS Dormitory"
               description="RS Dormitory is a website that a student can use to find a list of rooms available to live in while attending their respective universities. This site targets college students who are looking for dormitory rooms to rent. It provides a comprehensive list of dormitories across the country and information about each one, such as location, rooms, and pricing. With the help of this website, students can easily find a room that fits their needs and budget. (P.S: The demo was explained in Filipino)"
               demoLink="https://drive.google.com/file/d/1xmG44KwRbimRtinUSd1RcYP4Vxn7_knc/view?usp=sharing"            
-            />
-          </Col>
-
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={tolentino}
-              isWeb={true}
-              title="Sen. Francis Tolentino’s Official Website"
-              description="I developed and maintained the official website of Senator Francis Tolentino, serving as a digital hub for legislative updates, public service announcements, media content, and community engagement. Built on WordPress, the site was designed to reflect the senator’s values, amplify his advocacies, and provide constituents with easy access to resources and news."
-              webLink="https://francistolentino.ph/"            
             />
           </Col>
 
@@ -127,7 +127,7 @@ function Projects() {
               imgPath={giga}
               isWeb={true}
               title="Giga Cinema"
-              description="I founded and managed Giga Cinema, a monetized YouTube passion project that achieved over 100 million views in its first year. I edited and published more than 400 videos, resulting in a 200% increase in average watch time and growing the channel by 80,000+ subscribers. Beyond content creation, I spearheaded brand partnerships with TikTok and Fandomion, generating additional revenue streams and expanding the channel’s digital reach."
+              description="I founded and managed Giga Cinema, a monetized YouTube passion project that achieved over 100 million views in its first year. I edited and published more than 400 videos, resulting in a 200% increase in average watch time and growing the channel by 100,000+ subscribers. Beyond content creation, I spearheaded brand partnerships with TikTok and Fandomion, generating additional revenue streams and expanding the channel’s digital reach."
               webLink="https://www.youtube.com/@GigaCinemaOfficial"            
             />
           </Col>
